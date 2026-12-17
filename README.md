@@ -23,3 +23,9 @@ is not writable).
 - Under 1 MiB (about 260 KB)
 - Deterministic: fixed random seed, no timestamps; two runs produce
   byte-identical files (verified by md5)
+
+![make.fun badge](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f.svg)
+![rank](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/p220043-cpu/golden-retriever-sofa/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/p220043-cpu/golden-retriever-sofa/reward.svg)
+
+Bounty: https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f
