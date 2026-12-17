@@ -28,4 +28,4 @@ is not writable).
 ![rank](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/p220043-cpu/golden-retriever-sofa/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f/p220043-cpu/golden-retriever-sofa/reward.svg)
 
-Bounty: https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f
+[View this bounty on make.fun](https://make.fun/bounty/u-bryanphan-deny-everything-the-golden-retriever-sofa-a1738a9f)
